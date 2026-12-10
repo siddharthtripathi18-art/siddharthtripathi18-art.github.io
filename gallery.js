@@ -290,6 +290,16 @@ window.SITE_GALLERY = [
     "poster": "assets/work/_previews/Video_%26_motion__Agent_Prompt_Injection.jpg"
   },
   {
+    "title": "SiteAppPro Launch",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/SiteAppPro_Launch.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__SiteAppPro_Launch.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__SiteAppPro_Launch.jpg"
+  },
+  {
     "title": "Cybersecurity Ebook V2",
     "category": "Ebooks & case studies",
     "image": "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p1.jpg",
