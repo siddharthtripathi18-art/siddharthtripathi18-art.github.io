@@ -44,6 +44,15 @@ window.SITE_CASES = [
           "The work powered ongoing marketing, event promotion and everyday LinkedIn engagement. Over the four months, the company's following grew from 8,000 to 12,000, a 50% increase."
         ],
         "images": []
+      },
+      {
+        "heading": "More from this project",
+        "paras": [],
+        "images": [
+          "case-studies/1%20LinkedIn%20Content%20%26%20Creative%20System/07.png",
+          "case-studies/1%20LinkedIn%20Content%20%26%20Creative%20System/08.png",
+          "case-studies/1%20LinkedIn%20Content%20%26%20Creative%20System/09.png"
+        ]
       }
     ]
   },
