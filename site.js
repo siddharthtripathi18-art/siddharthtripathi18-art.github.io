@@ -2,6 +2,9 @@
 (function () {
   "use strict";
   var S = window.SITE || {};
+  var P = window.SITE_PROFILE || {};
+  if (P.cv) S.cv = P.cv;
+  if (P.photo) S.photo = P.photo;
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var esc = function (t) {

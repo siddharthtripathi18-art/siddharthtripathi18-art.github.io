@@ -16,8 +16,8 @@ window.SITE = {
   role: "Senior Marketing Designer",       // your title
   roleTags: "SaaS · Motion",               // small line above the big headline
   email: "siddharthtripathi18@gmail.com",  // every "Email me" button opens this
-  cv: "assets/cv/cv.pdf",                  // put your CV PDF here with this name
-  photo: "",                               // e.g. "assets/img/me.jpg" (About section)
+  cv: "assets/cv/cv.pdf",                  // used only if assets/cv/ is empty (any PDF there is picked up)
+  photo: "",                               // used only if assets/photo/ is empty (any photo there is picked up)
   available: "Open to full-time roles and freelance projects",   // the green-dot chip
 
   // ---------- Your links ----------
