@@ -1,6 +1,16 @@
 /* Made by tools/update_site.py. Don't edit: run "Update website.bat" instead. */
 window.SITE_GALLERY = [
   {
+    "title": "Eternal final",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/Eternal%20final.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__Eternal_final.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Eternal_final.jpg"
+  },
+  {
     "title": "Dan Gingiss",
     "category": "Video & motion",
     "image": "",
