@@ -260,16 +260,6 @@ window.SITE_GALLERY = [
     "poster": "assets/work/_previews/Video_%26_motion__AI_made_the_attackers_faster.jpg"
   },
   {
-    "title": "The Essential Eight just changed. Here's what it means for you",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/The%20Essential%20Eight%20just%20changed.%20Here%27s%20what%20it%20means%20for%20you..mp4",
-    "w": 1080,
-    "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__The_Essential_Eight_just_changed._Here%27s_what_it_means_for_you..mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__The_Essential_Eight_just_changed._Here%27s_what_it_means_for_you..jpg"
-  },
-  {
     "title": "Testing using AI vertical",
     "category": "Video & motion",
     "image": "",
@@ -337,16 +327,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__Why_security_advice_fails_v6.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__Why_security_advice_fails_v6.jpg"
-  },
-  {
-    "title": "Why security advice fails v2",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/Why%20security%20advice%20fails%20v2.mp4",
-    "w": 1080,
-    "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__Why_security_advice_fails_v2.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Why_security_advice_fails_v2.jpg"
   },
   {
     "title": "What happens at 3AM1",
@@ -417,16 +397,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__CyberDoneSimple.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__CyberDoneSimple.jpg"
-  },
-  {
-    "title": "The first hour after a click",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/The%20first%20hour%20after%20a%20click.mp4",
-    "w": 1080,
-    "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__The_first_hour_after_a_click.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__The_first_hour_after_a_click.jpg"
   },
   {
     "title": "World Business Forum2",
