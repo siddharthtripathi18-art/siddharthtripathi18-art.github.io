@@ -1,6 +1,26 @@
 /* Made by tools/update_site.py. Don't edit: run "Update website.bat" instead. */
 window.SITE_GALLERY = [
   {
+    "title": "AtherEnergy",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/AtherEnergy.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__AtherEnergy.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__AtherEnergy.jpg"
+  },
+  {
+    "title": "Ron kaufman",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/Ron%20kaufman.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__Ron_kaufman.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Ron_kaufman.jpg"
+  },
+  {
     "title": "Dan Gingiss Podcast",
     "category": "Video & motion",
     "image": "",
@@ -21,14 +41,14 @@ window.SITE_GALLERY = [
     "poster": "assets/work/_previews/Video_%26_motion__AngelOne.jpg"
   },
   {
-    "title": "Eternal Annual Presentation",
+    "title": "Eternal",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/Eternal%20Annual%20Presentation.mp4",
+    "video": "assets/work/Video%20%26%20motion/Eternal.mp4",
     "w": 1920,
     "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__Eternal.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Eternal.jpg"
   },
   {
     "title": "XEBO Business Card",
