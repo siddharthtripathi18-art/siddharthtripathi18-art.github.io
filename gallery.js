@@ -1,6 +1,16 @@
 /* Made by tools/update_site.py. Don't edit: run "Update website.bat" instead. */
 window.SITE_GALLERY = [
   {
+    "title": "Dan Gingiss Podcast",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/Dan%20Gingiss%20Podcast.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.jpg"
+  },
+  {
     "title": "AngelOne",
     "category": "Video & motion",
     "image": "",
@@ -19,16 +29,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.jpg"
-  },
-  {
-    "title": "Dan Gingiss Podcast",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/Dan%20Gingiss%20Podcast.mp4",
-    "w": 1080,
-    "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.jpg"
   },
   {
     "title": "XEBO Business Card",
@@ -268,16 +268,6 @@ window.SITE_GALLERY = [
     "h": 1920,
     "preview": "assets/work/_previews/Video_%26_motion__Testing_using_AI_vertical.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__Testing_using_AI_vertical.jpg"
-  },
-  {
-    "title": "passkeys vertical",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/passkeys%20vertical.mp4",
-    "w": 1080,
-    "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__passkeys_vertical.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__passkeys_vertical.jpg"
   },
   {
     "title": "Agent Prompt Injection",
