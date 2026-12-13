@@ -32,7 +32,7 @@ window.SITE = {
 
   // ---------- Big headline + intro (top of the home page) ----------
   // The part in *stars* gets the teal-to-blue gradient.
-  headline: "Designing brands, building experiences, and *bringing ideas to life.*",
+  headline: "Designing *brands* and *experiences* that connect.",
   intro:
     "7+ years of experience in creative and marketing design, working across brand identities, digital campaigns, marketing communication, and motion design. With a strong focus on SaaS and technology brands.",
 

@@ -4,11 +4,41 @@ window.SITE_GALLERY = [
     "title": "AtherEnergy",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/AtherEnergy.mp4",
+    "video": "assets/work/Video%20%26%20motion/1%20AtherEnergy.mp4",
     "w": 1920,
     "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__AtherEnergy.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__AtherEnergy.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__1_AtherEnergy.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__1_AtherEnergy.jpg"
+  },
+  {
+    "title": "AngelOne",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/2%20AngelOne.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__2_AngelOne.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__2_AngelOne.jpg"
+  },
+  {
+    "title": "Eternal",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/3%20Eternal.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__3_Eternal.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__3_Eternal.jpg"
+  },
+  {
+    "title": "Qantas video 1.25x",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/4%20Qantas%20video%201.25x.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__4_Qantas_video_1.25x.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__4_Qantas_video_1.25x.jpg"
   },
   {
     "title": "Ron kaufman",
@@ -29,26 +59,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.jpg"
-  },
-  {
-    "title": "AngelOne",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/AngelOne.mp4",
-    "w": 1920,
-    "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__AngelOne.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__AngelOne.jpg"
-  },
-  {
-    "title": "Eternal",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/Eternal.mp4",
-    "w": 1920,
-    "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__Eternal.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Eternal.jpg"
   },
   {
     "title": "XEBO Business Card",
@@ -347,16 +357,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__What_happens_at_3AM1.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__What_happens_at_3AM1.jpg"
-  },
-  {
-    "title": "Qantas video 1.25x",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/Qantas%20video%201.25x.mp4",
-    "w": 1920,
-    "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__Qantas_video_1.25x.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Qantas_video_1.25x.jpg"
   },
   {
     "title": "Journey Mapping",
