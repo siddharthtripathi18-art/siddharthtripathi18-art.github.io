@@ -1,24 +1,34 @@
 /* Made by tools/update_site.py. Don't edit: run "Update website.bat" instead. */
 window.SITE_GALLERY = [
   {
-    "title": "Eternal final",
+    "title": "AngelOne",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/Eternal%20final.mp4",
+    "video": "assets/work/Video%20%26%20motion/AngelOne.mp4",
     "w": 1920,
     "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__Eternal_final.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Eternal_final.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__AngelOne.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__AngelOne.jpg"
   },
   {
-    "title": "Dan Gingiss",
+    "title": "Eternal Annual Presentation",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/Dan%20Gingiss.mp4",
+    "video": "assets/work/Video%20%26%20motion/Eternal%20Annual%20Presentation.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Eternal_Annual_Presentation.jpg"
+  },
+  {
+    "title": "Dan Gingiss Podcast",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/Dan%20Gingiss%20Podcast.mp4",
     "w": 1080,
     "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__Dan_Gingiss.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Dan_Gingiss.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Dan_Gingiss_Podcast.jpg"
   },
   {
     "title": "XEBO Business Card",
@@ -45,14 +55,14 @@ window.SITE_GALLERY = [
     "h": 1341
   },
   {
-    "title": "Nate Brown Podcast reel",
+    "title": "Nate Brown Podcast",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/Nate%20Brown%20Podcast%20reel.mp4",
+    "video": "assets/work/Video%20%26%20motion/Nate%20Brown%20Podcast.mp4",
     "w": 1080,
     "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__Nate_Brown_Podcast_reel.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__Nate_Brown_Podcast_reel.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__Nate_Brown_Podcast.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__Nate_Brown_Podcast.jpg"
   },
   {
     "title": "fact",
@@ -141,16 +151,6 @@ window.SITE_GALLERY = [
     "video": "",
     "w": 1336,
     "h": 1342
-  },
-  {
-    "title": "The $200k email - Christmas",
-    "category": "Video & motion",
-    "image": "",
-    "video": "assets/work/Video%20%26%20motion/The%20%24200k%20email%20-%20Christmas.mp4",
-    "w": 1080,
-    "h": 1920,
-    "preview": "assets/work/_previews/Video_%26_motion__The_%24200k_email_-_Christmas.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__The_%24200k_email_-_Christmas.jpg"
   },
   {
     "title": "Market Research Trends 2024",
@@ -293,7 +293,7 @@ window.SITE_GALLERY = [
     "title": "SiteAppPro Launch",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/SiteAppPro_Launch.mp4",
+    "video": "assets/work/Video%20%26%20motion/SiteAppPro%20Launch.mp4",
     "w": 1920,
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__SiteAppPro_Launch.mp4",
