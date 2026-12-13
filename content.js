@@ -32,9 +32,9 @@ window.SITE = {
 
   // ---------- Big headline + intro (top of the home page) ----------
   // The part in *stars* gets the teal-to-blue gradient.
-  headline: "Making SaaS brands look as good as the *products they build*",
+  headline: "Designing brands, building experiences, and *bringing ideas to life.*",
   intro:
-    "7+ years in creative and marketing design, with 5 years dedicated to SaaS. Bringing products, brands and ideas to life through design, storytelling and motion.",
+    "7+ years of experience in creative and marketing design, working across brand identities, digital campaigns, marketing communication, and motion design. With a strong focus on SaaS and technology brands.",
 
   // How many pieces per page in each work section (then a "Next page" button)
   perPage: 25,
