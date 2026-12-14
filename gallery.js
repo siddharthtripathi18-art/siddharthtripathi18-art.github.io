@@ -41,6 +41,82 @@ window.SITE_GALLERY = [
     "poster": "assets/work/_previews/Video_%26_motion__4_Qantas_video_1.25x.jpg"
   },
   {
+    "title": "Reimagining the future of CX",
+    "category": "Ebooks & case studies",
+    "image": "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p1.jpg",
+    "video": "",
+    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Reimagining%20the%20future%20of%20CX.pdf",
+    "pages": [
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p1.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p2.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p3.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p4.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p5.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p6.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p7.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p8.jpg"
+    ],
+    "w": 595,
+    "h": 841
+  },
+  {
+    "title": "Market Research Trends 2024",
+    "category": "Ebooks & case studies",
+    "image": "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p1.jpg",
+    "video": "",
+    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Market%20Research%20Trends%202024.pdf",
+    "pages": [
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p1.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p2.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p3.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p4.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p5.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p6.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p7.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p8.jpg"
+    ],
+    "w": 595,
+    "h": 841
+  },
+  {
+    "title": "Cybersecurity Ebook V2",
+    "category": "Ebooks & case studies",
+    "image": "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p1.jpg",
+    "video": "",
+    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Cybersecurity%20Ebook%20V2.pdf",
+    "pages": [
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p1.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p2.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p3.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p4.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p5.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p6.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p7.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p8.jpg"
+    ],
+    "w": 595,
+    "h": 841
+  },
+  {
+    "title": "AI E-Book (2)",
+    "category": "Ebooks & case studies",
+    "image": "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p1.jpg",
+    "video": "",
+    "pdf": "assets/work/Ebooks%20%26%20case%20studies/AI%20E-Book%20%282%29.pdf",
+    "pages": [
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p1.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p2.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p3.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p4.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p5.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p6.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p7.jpg",
+      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book_%282%29__p8.jpg"
+    ],
+    "w": 595,
+    "h": 841
+  },
+  {
     "title": "Ron kaufman",
     "category": "Video & motion",
     "image": "",
@@ -183,63 +259,6 @@ window.SITE_GALLERY = [
     "h": 1342
   },
   {
-    "title": "Market Research Trends 2024",
-    "category": "Ebooks & case studies",
-    "image": "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p1.jpg",
-    "video": "",
-    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Market%20Research%20Trends%202024.pdf",
-    "pages": [
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p1.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p2.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p3.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p4.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p5.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p6.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p7.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Market_Research_Trends_2024__p8.jpg"
-    ],
-    "w": 595,
-    "h": 841
-  },
-  {
-    "title": "AI E-Book",
-    "category": "Ebooks & case studies",
-    "image": "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p1.jpg",
-    "video": "",
-    "pdf": "assets/work/Ebooks%20%26%20case%20studies/AI%20E-Book.pdf",
-    "pages": [
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p1.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p2.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p3.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p4.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p5.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p6.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p7.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__AI_E-Book__p8.jpg"
-    ],
-    "w": 595,
-    "h": 841
-  },
-  {
-    "title": "Reimagining the future of CX",
-    "category": "Ebooks & case studies",
-    "image": "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p1.jpg",
-    "video": "",
-    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Reimagining%20the%20future%20of%20CX.pdf",
-    "pages": [
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p1.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p2.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p3.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p4.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p5.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p6.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p7.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Reimagining_the_future_of_CX__p8.jpg"
-    ],
-    "w": 595,
-    "h": 841
-  },
-  {
     "title": "StickmanCyber Business Card",
     "category": "Print",
     "image": "assets/work/Print/StickmanCyber%20Business%20Card.png",
@@ -318,25 +337,6 @@ window.SITE_GALLERY = [
     "h": 1080,
     "preview": "assets/work/_previews/Video_%26_motion__SiteAppPro_Launch.mp4",
     "poster": "assets/work/_previews/Video_%26_motion__SiteAppPro_Launch.jpg"
-  },
-  {
-    "title": "Cybersecurity Ebook V2",
-    "category": "Ebooks & case studies",
-    "image": "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p1.jpg",
-    "video": "",
-    "pdf": "assets/work/Ebooks%20%26%20case%20studies/Cybersecurity%20Ebook%20V2.pdf",
-    "pages": [
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p1.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p2.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p3.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p4.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p5.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p6.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p7.jpg",
-      "assets/work/_previews/Ebooks_%26_case_studies__Cybersecurity_Ebook_V2__p8.jpg"
-    ],
-    "w": 595,
-    "h": 841
   },
   {
     "title": "Why security advice fails v6",
