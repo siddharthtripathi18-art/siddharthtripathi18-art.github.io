@@ -31,14 +31,24 @@ window.SITE_GALLERY = [
     "poster": "assets/work/_previews/Video_%26_motion__3_Eternal.jpg"
   },
   {
+    "title": "Urban Company",
+    "category": "Video & motion",
+    "image": "",
+    "video": "assets/work/Video%20%26%20motion/4%20Urban%20Company.mp4",
+    "w": 1920,
+    "h": 1080,
+    "preview": "assets/work/_previews/Video_%26_motion__4_Urban_Company.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__4_Urban_Company.jpg"
+  },
+  {
     "title": "Qantas video 1.25x",
     "category": "Video & motion",
     "image": "",
-    "video": "assets/work/Video%20%26%20motion/4%20Qantas%20video%201.25x.mp4",
+    "video": "assets/work/Video%20%26%20motion/5%20Qantas%20video%201.25x.mp4",
     "w": 1920,
     "h": 1080,
-    "preview": "assets/work/_previews/Video_%26_motion__4_Qantas_video_1.25x.mp4",
-    "poster": "assets/work/_previews/Video_%26_motion__4_Qantas_video_1.25x.jpg"
+    "preview": "assets/work/_previews/Video_%26_motion__5_Qantas_video_1.25x.mp4",
+    "poster": "assets/work/_previews/Video_%26_motion__5_Qantas_video_1.25x.jpg"
   },
   {
     "title": "Reimagining the future of CX",
